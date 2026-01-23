@@ -1,0 +1,8 @@
+>=x11-libs/libdrm-2.4.127 video_cards_radeon
+>=media-libs/freetype-2.14.1-r1 harfbuzz
+>=app-crypt/gcr-3.41.2-r2:0 gtk
+>=media-libs/libepoxy-1.5.10-r3 X
+>=media-libs/libglvnd-1.7.0 X
+>=media-libs/mesa-25.2.8 X
+>=app-text/xmlto-0.0.28-r11 text
+media-video/pipewire sound-server
