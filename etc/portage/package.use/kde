@@ -1,0 +1,11 @@
+>=x11-libs/libdrm-2.4.131 video_cards_radeon
+>=kde-frameworks/kwindowsystem-6.22.0 X
+>=dev-qt/qtbase-6.10.1 X
+>=x11-libs/libxkbcommon-1.13.1 X
+>=x11-libs/gtk+-3.24.51 X
+>=media-libs/libepoxy-1.5.10-r3 X
+>=x11-libs/cairo-1.18.4-r1 X
+kde-plasma/plasma-workspace X
+dev-qt/qtmultimedia X
+>=media-libs/mesa-25.2.8 X
+>=sys-apps/dbus-1.16.2 X

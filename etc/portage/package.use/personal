@@ -1,0 +1,5 @@
+www-client/firefox pgo
+>=media-libs/libvpx-1.15.2 postproc
+>=app-crypt/libsecret-0.21.7 crypt
+sys-devel/gcc pgo
+dev-lang/python pgo
