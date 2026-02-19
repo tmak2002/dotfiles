@@ -1,4 +1,4 @@
->=x11-libs/libdrm-2.4.131 video_cards_radeon
+kde-plasma/plasma-meta -crash-handler
 >=kde-frameworks/kwindowsystem-6.22.0 X
 >=dev-qt/qtbase-6.10.1 X
 >=x11-libs/libxkbcommon-1.13.1 X
@@ -9,3 +9,5 @@ kde-plasma/plasma-workspace X
 dev-qt/qtmultimedia X
 >=media-libs/mesa-25.2.8 X
 >=sys-apps/dbus-1.16.2 X
+app-misc/kira bin
+>=net-dns/avahi-0.9_rc2-r3 mdnsresponder-compat

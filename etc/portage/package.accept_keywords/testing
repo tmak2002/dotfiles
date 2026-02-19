@@ -1,0 +1,5 @@
+# */* ~amd64
+app-admin/ansible-core ~amd64
+app-admin/ansible ~amd64
+app-admin/ansible-lint ~amd64
+x11-terms/rio ~amd64
